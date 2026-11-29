@@ -82,6 +82,21 @@ For recurring B2B services charged at a linear monthly rate:
 
 These are optional products sold by the creator of this repository. Review the product scope before downloading or buying.
 
+## MSP monthly billing check
+
+Managed IT service providers (MSPs) can review recurring license charges and customer billing without replacing their billing system. For a first manual review, use approved contract rates and independently verified billable quantities for one client, service, currency and month.
+
+Fictional example, USD before tax:
+
+| Review | Expected | Invoiced | Variance (invoiced minus expected) |
+| --- | ---: | ---: | ---: |
+| Customer invoice: 25 billable seats at $20 | $500 | $440 | -$60 |
+| Supplier invoice: 25 approved seats at $12 | $300 | $324 | +$24 |
+
+These are two separate exceptions: possible underbilling of the customer and possible overbilling by the supplier. Check contract dates, usage evidence, credits, and whether any differences are legitimate. Do not count an exception as recovered money or automatically charge a customer. The example assumes linear monthly rates, no proration, taxes, discounts or FX.
+
+Try the existing [free single-group Invoice Rate Checker](https://igamingexecutive.gumroad.com/l/free-invoice-rate-check-starter?utm_source=github&utm_medium=referral&utm_campaign=msp_billing_check), or review the scope of [BillGap Audit](https://igamingexecutive.gumroad.com/l/billgap-audit?utm_source=github&utm_medium=referral&utm_campaign=msp_billing_check) for offline contract and invoice CSV comparison. These are tools sold by the repository creator. They do not automatically collect Microsoft, distributor or PSA data, match live seat counts, or update invoices. Expected quantities must be verified separately; the above example is not an executed product test or a customer result.
+
 ## Free 3-Outcome Day Check
 
 [Try the free day capacity check](https://minasyannarek13-rbb.github.io/ops-automation-skills/day-check/). Check whether three priorities fit your working minutes after commitments and a buffer. No account, data upload or paid purchase is required. This is a simple capacity check, not a calendar scheduler. The optional full Personal Command Center is sold separately.
