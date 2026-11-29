@@ -65,6 +65,23 @@ The supported variance is **+$10**. Review the overage against the signed terms 
 
 You can perform this review manually or in a spreadsheet. For a reusable, read-only AI-assisted review procedure, see our [Billing Variance Auditor on Agensi](https://www.agensi.io/skills/billing-variance-auditor). It is a paid skill; it does not connect to accounting systems, make payments, or replace contract review. This example is synthetic, not a customer case or a claim of tested marketplace-agent performance.
 
+## Contract vs invoice checklist
+
+For recurring B2B services charged at a linear monthly rate:
+
+1. Collect the signed rate schedule and the invoice-line CSV. Keep the original invoice and contract references.
+2. Match each client, service, billing month and currency. Resolve missing or overlapping contract periods.
+3. Verify quantities, rate, applicable discounts and minimum charges. Check duplicate and incomplete rows before calculating.
+4. Calculate the expected charge and compare it with the invoiced amount. Review exceptions separately by currency.
+5. Export or record the discrepancies for human review; don't approve a payment or claim a recovery from an unexplained variance.
+
+**Try a single-line example:** $18 × 12 units = $216 expected. An invoice of $200 differs by −$16 (invoiced minus expected), indicating possible underbilling. No customer data or customer savings are represented.
+
+- [Free Invoice Rate Checker (Gumroad)](https://igamingexecutive.gumroad.com/l/free-invoice-rate-check-starter?utm_source=github&utm_medium=referral&utm_campaign=invoice_checklist) — downloadable offline calculator for one manually entered billing group; optional contribution at checkout.
+- [Full BillGap Audit ($49 one-time)](https://igamingexecutive.gumroad.com/l/billgap-audit?utm_source=github&utm_medium=referral&utm_campaign=invoice_checklist) — separate paid offline utility for contract and invoice CSV reconciliation with exportable findings. No PDF import, tiered pricing, FX conversion or payment integration.
+
+These are optional products sold by the creator of this repository. Review the product scope before downloading or buying.
+
 ## Related tools by the creator
 
 - [Free receipt check on Agensi](https://www.agensi.io/skills/single-action-receipt-check)
