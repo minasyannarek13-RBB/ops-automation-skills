@@ -86,6 +86,10 @@ These are optional products sold by the creator of this repository. Review the p
 
 [Try the free day capacity check](https://minasyannarek13-rbb.github.io/ops-automation-skills/day-check/). Check whether three priorities fit your working minutes after commitments and a buffer. No account, data upload or paid purchase is required. This is a simple capacity check, not a calendar scheduler. The optional full Personal Command Center is sold separately.
 
+## Your Personal Command Center
+
+[Product guide and edition comparison](https://minasyannarek13-rbb.github.io/ops-automation-skills/personal-command-center/). Learn how to build a personal AI-guided productivity system, see the actual mobile browser layout, compare the separately sold editions, and understand their limitations.
+
 ## Related tools by the creator
 
 - [Free receipt check on Agensi](https://www.agensi.io/skills/single-action-receipt-check)
