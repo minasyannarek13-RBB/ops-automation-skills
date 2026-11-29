@@ -82,6 +82,10 @@ For recurring B2B services charged at a linear monthly rate:
 
 These are optional products sold by the creator of this repository. Review the product scope before downloading or buying.
 
+## Free 3-Outcome Day Check
+
+[Try the free day capacity check](https://minasyannarek13-rbb.github.io/ops-automation-skills/day-check/). Check whether three priorities fit your working minutes after commitments and a buffer. No account, data upload or paid purchase is required. This is a simple capacity check, not a calendar scheduler. The optional full Personal Command Center is sold separately.
+
 ## Related tools by the creator
 
 - [Free receipt check on Agensi](https://www.agensi.io/skills/single-action-receipt-check)
