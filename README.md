@@ -50,11 +50,27 @@ python3 -B -m unittest discover -s tests
 
 The checker trusts supplied evidence labels, not their real-world provenance. Only one expected action is supported. Independent agent-host and customer validation have not been performed. Do not provide secrets, credentials or unredacted customer records.
 
+## Worked invoice reconciliation example
+
+Consider a fictional monthly vendor invoice, using one currency and pre-tax amounts:
+
+| Contract component | Approved terms | Expected | Invoiced |
+| --- | --- | ---: | ---: |
+| Monthly subscription | $100 fixed | $100 | $100 |
+| Overage | 1,200 units used, 1,000 included; $0.10 per extra unit | $20 | $30 |
+| Approved credit | $5 | -$5 | -$5 |
+| **Total** | | **$115** | **$125** |
+
+The supported variance is **+$10**. Review the overage against the signed terms and usage evidence before approving or disputing the invoice. Do not count the same line-level and invoice-level variance twice. Missing evidence is a review exception, not proof of fraud or guaranteed recoverable money.
+
+You can perform this review manually or in a spreadsheet. For a reusable, read-only AI-assisted review procedure, see our [Billing Variance Auditor on Agensi](https://www.agensi.io/skills/billing-variance-auditor). It is a paid skill; it does not connect to accounting systems, make payments, or replace contract review. This example is synthetic, not a customer case or a claim of tested marketplace-agent performance.
+
 ## Related tools by the creator
 
 - [Free receipt check on Agensi](https://www.agensi.io/skills/single-action-receipt-check)
 - [AI Agent Outcome & Receipt Auditor](https://www.agensi.io/skills/ai-agent-outcome-receipt-auditor) — paid multi-outcome review.
 - [AI Operations Evidence & Reliability Toolkit](https://www.agensi.io/bundles/ai-operations-evidence-reliability-toolkit) — paid four-skill bundle.
+- [Billing Variance Auditor](https://www.agensi.io/skills/billing-variance-auditor) — paid contract-rate and invoice variance review.
 - [Revenue Assurance Suite](https://www.agensi.io/skills/revenue-assurance-suite) — separate paid offline financial toolkit.
 
 Disclosure: these are our own products. The paid tools are optional and are not included in this repository. The free tool does not require a purchase, an Agensi account, or an external API.
