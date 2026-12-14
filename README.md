@@ -77,8 +77,8 @@ For recurring B2B services charged at a linear monthly rate:
 
 **Try a single-line example:** $18 × 12 units = $216 expected. An invoice of $200 differs by −$16 (invoiced minus expected), indicating possible underbilling. No customer data or customer savings are represented.
 
-- [Free Invoice Rate Checker (Gumroad)](https://igamingexecutive.gumroad.com/l/free-invoice-rate-check-starter?utm_source=github&utm_medium=referral&utm_campaign=invoice_checklist) — downloadable offline calculator for one manually entered billing group; optional contribution at checkout.
-- [Full BillGap Audit ($49 one-time)](https://igamingexecutive.gumroad.com/l/billgap-audit?utm_source=github&utm_medium=referral&utm_campaign=invoice_checklist) — separate paid offline utility for contract and invoice CSV reconciliation with exportable findings. No PDF import, tiered pricing, FX conversion or payment integration.
+- [Free Invoice Rate Checker (Gumroad)](https://opsautolab.gumroad.com/l/free-invoice-rate-check-starter?utm_source=github&utm_medium=referral&utm_campaign=invoice_checklist) — downloadable offline calculator for one manually entered billing group; optional contribution at checkout.
+- [Full BillGap Audit ($49 one-time)](https://opsautolab.gumroad.com/l/billgap-audit?utm_source=github&utm_medium=referral&utm_campaign=invoice_checklist) — separate paid offline utility for contract and invoice CSV reconciliation with exportable findings. No PDF import, tiered pricing, FX conversion or payment integration.
 
 These are optional products sold by the creator of this repository. Review the product scope before downloading or buying.
 
